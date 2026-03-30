@@ -1,0 +1,14 @@
+{
+  "start_minimized": false,
+  "auto_start": false,
+  "theme": "Light",
+  "voice_enabled": true,
+  "voice_timeout": 10,
+  "tts_enabled": true,
+  "ai_timeout": 15,
+  "rate_limit": 60,
+  "personality": "professional",
+  "window_geometry": "800x600+52+52",
+  "safe_mode": true,
+  "onboarding_completed": true
+}
